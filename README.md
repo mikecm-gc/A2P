@@ -19,3 +19,12 @@ Required in both:
 
 Important note:
 The welcome message sent after the customer texts the keyword must contain all required disclosures before any other content is sent.
+
+Signup Example:
+Get Exclusive Crestron Home Notifications
+
+Text JOIN to +1 (574) 216-7767 to receive notifications from Crestron Home.
+
+Msg & data rates may apply. Reply HELP for help. Reply STOP to cancel. 
+Terms: github.com/mikecm-gc/A2P/blob/main/terms 
+Privacy: github.com/mikecm-gc/A2P/blob/main/privacy
